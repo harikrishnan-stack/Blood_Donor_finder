@@ -1,10 +1,5 @@
 # Blood Donor Finder
 
-> **Course:** 22IT321 Object Oriented Programming (College Mini-Project)
-> **Academic Disclaimer:** This application is an academic blood donor directory and request management system. It is **not** a medical matching, blood compatibility testing, or transfusion approval system. Actual blood donation must always be coordinated and screened by qualified medical professionals.
-
----
-
 ## 1. Project Overview
 
 **Blood Donor Finder** is a desktop Java Swing (`JFrame`) application built with pure **JDK 17+** (no external libraries, no database server, and no web framework). It provides a lightweight directory where users can register as blood donors, search for available donors by blood group and city, manage their donor profiles, and log or cancel blood requests, while administrators oversee donor records and blood request statuses.
