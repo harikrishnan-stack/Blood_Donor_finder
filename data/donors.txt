@@ -1,0 +1,9 @@
+donorId,fullName,age,gender,bloodGroup,phoneNumber,city,available
+DNR-1001,Arun Kumar,24,Male,O+,9876543210,Chennai,Available
+DNR-1002,Priya Nair,28,Female,A+,9845012345,Madurai,Available
+DNR-1003,Karthik Raja,31,Male,B+,9789011223,Coimbatore,Available
+DNR-1004,Divya Bharathi,22,Female,AB+,9654321098,Chennai,Not Available
+DNR-1005,Suresh Babu,35,Male,O-,9512345678,Trichy,Available
+DNR-1006,Anitha Devi,27,Female,B-,9443219876,Madurai,Available
+DNR-1007,Vikram Singh,29,Male,A-,9123456780,Salem,Not Available
+DNR-1008,Meena Sundaram,26,Female,AB-,9900112233,Chennai,Available

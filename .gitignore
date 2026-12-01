@@ -1,0 +1,11 @@
+# Compiled class files and build outputs
+out/
+*.class
+
+# Temporary and OS files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
